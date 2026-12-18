@@ -1,4 +1,4 @@
-# Krillion Daily Dive Dataset
+# Rarillion Daily Dive Dataset
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 ![Dives](https://img.shields.io/badge/dives-70%2B-blue)
@@ -7,6 +7,10 @@
 
 Every **Krillion** daily trivia dive — prompts and rarity-tiered answers — as clean,
 structured open data. **Updated daily by an automated pipeline.**
+
+> This repository is maintained by the **Rarillion** project ([rarillion.app](https://rarillion.app))
+> as its seed dataset. Original collection and the daily pipeline are by
+> [KrillionHQ](https://krillionhq.com/); redistributed under [CC BY 4.0](LICENSE).
 
 **Krillion** is a free daily trivia game, the "daily trivia dive": 7 open prompts
 a day, where the **rarest valid answer scores the most** — from Plankton (10 points)
@@ -115,5 +119,5 @@ dataset built for players and researchers, maintained by
 
 **Cite as:**
 
-> KrillionHQ (2026). *Krillion Daily Dive Dataset* — prompts and rarity-tiered
-> answers for every Krillion daily dive. https://github.com/StruggleYang/krillion-dataset
+> KrillionHQ (2026). *Rarillion Daily Dive Dataset* — prompts and rarity-tiered
+> answers for every Krillion daily dive. https://github.com/Vitalcheffe/rarillion

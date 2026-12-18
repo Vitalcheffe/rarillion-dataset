@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: Krillion Daily Dive Dataset
+title: Rarillion Daily Dive Dataset
 message: >-
   If you use this dataset, please cite it using the
   metadata from this file.
@@ -10,8 +10,9 @@ authors:
 version: "2026-09-24"
 date-released: "2026-09-24"
 license: CC-BY-4.0
-url: https://github.com/StruggleYang/krillion-dataset
+url: https://github.com/Vitalcheffe/rarillion
 keywords:
+  - rarillion
   - krillion
   - daily trivia
   - daily games
